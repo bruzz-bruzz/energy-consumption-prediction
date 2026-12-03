@@ -2,7 +2,6 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 import joblib
-from datetime import datetime
 from sklearn.metrics import r2_score, mean_absolute_error, mean_absolute_percentage_error, mean_squared_error
 model = LinearRegression(
     n_jobs=-1
@@ -38,3 +37,4 @@ print(f'R2 Score: {r2:.4f}')
 print(f'Mean Absolute Error: {mae:.4f}')
 print(f'Mean Absolute Percentage Error: {mape:.4f}')
 print(f'Mean Squared Error: {mse:.4f}')
+joblib.dump(model,'predictor.pkl',compress=3)
