@@ -27,6 +27,9 @@ Our `CatBoostRegressor` model demonstrates the following performance metrics:
 - **Explainability:** Integrated SHAP (SHapley Additive exPlanations) values to interpret why a specific prediction was made.
 - **Interactive UI:** User-friendly controls for building parameters like temperature, occupancy, and equipment usage.
 
+## 📜 License
+This project is licensed under the MIT License - see the LICENSE file for details.
+
 ## ⚙️ How to Run Locally
 1. Clone the repository.
 2. Install dependencies:
