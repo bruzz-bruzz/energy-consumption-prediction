@@ -7,7 +7,7 @@
 This project provides a comprehensive dashboard to analyze and predict building energy consumption using machine learning.
 
 ## 🚀 Live App
-[Access the Application](https://27r692ndptjru2ihqq4k.streamlit.app/about)
+[Access the Application](https://27r692ndp2tjru2i5hqq4k.streamlit.app/)
 
 ## 📊 Dataset
 The model is trained on the [Energy Consumption Prediction dataset](https://www.kaggle.com/datasets/mrsimple07/energy-consumption-prediction).
