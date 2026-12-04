@@ -1,10 +1,14 @@
 import pandas as pd
+from catboost import CatBoostRegressor
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import r2_score, mean_absolute_error, mean_absolute_percentage_error, mean_squared_error
-model = LinearRegression(
-    n_jobs=-1,
-    random_state=42
+model = CatBoostRegressor(
+    random_state=42,
+    iterations=550,         
+    learning_rate=0.015,
+    depth=8,         
+    verbose=0
 )
 data = pd.read_csv("data.csv",index_col=False)
 data['Timestamp'] = pd.to_datetime(data['Timestamp'])
