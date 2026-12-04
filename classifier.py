@@ -110,3 +110,16 @@ if submit:
             )
         ).properties(height=500)
         st.altair_chart(chart, use_container_width=True)
+st.markdown("---")
+st.markdown(
+    """
+<div style="text-align: center; padding: 20px;">
+    <p>Made by bruzz-bruzz</p>
+    <div style="display: flex; justify-content: center; gap: 20px;">
+        <a href="https://github.com/bruzz-bruzz" target="_blank">GitHub Profile</a>
+        <a href="https://github.com/bruzz-bruzz/energy-consumption-prediction" target="_blank">GitHub Repository</a>
+    </div>
+</div>
+""",
+    unsafe_allow_html=True,
+)

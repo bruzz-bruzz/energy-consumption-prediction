@@ -29,3 +29,16 @@ We are actively looking into:
 - Advanced deep learning models (LSTM) for time-series forecasting.
 - Automated alert systems based on anomalous energy consumption detection.
 """)
+st.markdown("---")
+st.markdown(
+    """
+<div style="text-align: center; padding: 20px;">
+    <p>Made by bruzz-bruzz</p>
+    <div style="display: flex; justify-content: center; gap: 20px;">
+        <a href="https://github.com/bruzz-bruzz" target="_blank">GitHub Profile</a>
+        <a href="https://github.com/bruzz-bruzz/energy-consumption-prediction" target="_blank">GitHub Repository</a>
+    </div>
+</div>
+""",
+    unsafe_allow_html=True,
+)
